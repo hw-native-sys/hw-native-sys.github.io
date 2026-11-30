@@ -34,8 +34,8 @@ CHINESE_PROJECTS = {"pypto", "pypto-tools"}
 SHARED_ASSETS = {
     "style": ("assets/stylesheets/brand.css", "assets/stylesheets/docs.css"),
     "script": ("assets/javascripts/preferences.js",),
-    "image": ("assets/images/pypto.svg",),
-    "icon": ("assets/images/pypto.svg",),
+    "image": ("assets/images/pypto.png",),
+    "icon": ("assets/images/pypto.png",),
 }
 
 
