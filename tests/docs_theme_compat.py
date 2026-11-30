@@ -74,6 +74,9 @@ def prepare(repo: Path, project: str, expected_sha: str) -> None:
         "requirements-docs.txt" if project == "pypto-tools" else "docs/requirements.txt"
     )
     requirements = (repo / requirement_path).read_text()
+    if project == "simpler":
+        # The snapshot's mkdocstrings highlighter uses the PyMdown 11 API.
+        requirements += "\npymdown-extensions==11.0.2\n"
     if project == "pypto-tools":
         old = "mkdocs-material>=9.5,<9.7.2"
         if requirements.count(old) != 1:
