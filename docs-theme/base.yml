@@ -2,8 +2,8 @@
 theme:
   name: material
   font: false
-  logo: assets/images/pypto.svg
-  favicon: assets/images/pypto.svg
+  logo: assets/images/pypto.png
+  favicon: assets/images/pypto.png
   features:
     - navigation.tabs
     - navigation.sections

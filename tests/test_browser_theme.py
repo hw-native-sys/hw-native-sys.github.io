@@ -312,7 +312,7 @@ def test_shared_assets_load_from_each_site(
         ),
     )
     visit(page, site_origin, path)
-    assets = ["stylesheets/brand.css", "javascripts/preferences.js", "images/pypto.svg"]
+    assets = ["stylesheets/brand.css", "javascripts/preferences.js", "images/pypto.png"]
     if path != "/":
         assets.append("stylesheets/docs.css")
     for asset in assets:
